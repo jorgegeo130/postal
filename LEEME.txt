@@ -1,0 +1,31 @@
+POSTAL INTERACTIVA — NAVIDAD 2026
+
+1. Descomprime el ZIP en tu ordenador.
+2. Para probarla, abre index.html en tu navegador.
+3. Sube juntos index.html, estilo.css, postal.js y Familia26.webp a una
+   carpeta de tu servidor (por ejemplo, /navidad2026/).
+4. Abre esa dirección en el navegador y comparte el enlace por WhatsApp.
+   No necesita PHP, WordPress, base de datos ni servicios de terceros.
+
+CONTROLES
+- Móvil: amplía con dos dedos y arrastra para moverte.
+- Ordenador: rueda del ratón, doble clic, arrastre y botones + / −.
+- Ver postal completa: botón de las cuatro esquinas.
+- Visita guiada: 15 escenas de la postal original. Avanza manualmente
+  o pulsa ▶ para iniciar el recorrido automático.
+- El minimapa permite saltar a otra zona al pulsar sobre él.
+- Teclado, con el visor enfocado: flechas para desplazar, + y − para
+  ampliar/alejar y 0 para volver a la postal completa.
+
+IMAGEN Y PRIVACIDAD
+Se usa exclusivamente Familia26.webp, exactamente como fue facilitada.
+No se han creado ni incorporado otras imágenes.
+No se recopila información ni se envían datos a terceros.
+Se solicita a los buscadores que no indexen la página mediante noindex,
+pero eso NO restringe el acceso. Si quieres que solo la familia pueda
+entrar, activa la protección de la carpeta con contraseña en tu servidor.
+
+PERSONALIZACIÓN
+En postal.js están los títulos, descripciones y coordenadas de las 15
+escenas. Los bocadillos de diálogo adicionales no están incluidos en
+esta primera versión. La imagen conserva los textos del montaje original.

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b172b">
+<title>Navidad en familia · 2026</title>
+<link rel="stylesheet" href="estilo.css">
+<script src="postal.js" defer></script>
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <div class="branding"><span class="star" aria-hidden="true">✦</span><div><h1>Navidad en familia</h1><p>Belén · 2026</p></div></div>
+    <nav aria-label="Modo de visita" class="modes">
+      <button id="explore" aria-pressed="true">Explorar</button>
+      <button id="tour" aria-pressed="false">Visita guiada</button>
+    </nav>
+  </header>
+  <section id="viewer" class="viewer" aria-label="Postal familiar interactiva" tabindex="0">
+    <img id="picture" src="Familia26.webp" alt="Postal de Navidad 2026: un Belén lleno de personajes de la familia, una avioneta, balcones, una posada, una escuela y el nacimiento." draggable="false">
+    <div id="loading" role="status">Cargando la postal…</div>
+    <div class="tools" aria-label="Controles de imagen">
+      <button id="minus" aria-label="Alejar" title="Alejar">−</button>
+      <button id="plus" aria-label="Acercar" title="Acercar">+</button>
+      <button id="reset" aria-label="Ver la postal completa" title="Postal completa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button>
+    </div>
+    <div class="minimap" id="minimap" hidden aria-label="Vista general de la postal">
+      <img src="Familia26.webp" alt="" draggable="false">
+      <span id="viewbox"></span>
+    </div>
+    <div class="hint" id="hint">Amplía con dos dedos · Desliza para recorrer el Belén</div>
+  </section>
+  <footer class="bottom">
+    <div id="freePanel" class="free-panel">
+      <div><h2>¡Feliz Navidad, familia!</h2><p>Recorre el Belén y descubre quién se esconde en cada rincón.</p></div>
+      <button class="gold" id="start">Comenzar la visita <span aria-hidden="true">→</span></button>
+    </div>
+    <div id="tourPanel" hidden>
+      <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+      <div class="tour-panel">
+        <div class="scene" aria-live="polite"><p id="step" class="step"></p><h2 id="sceneTitle"></h2><p id="sceneText"></p></div>
+        <div class="navigation">
+          <button id="previous" aria-label="Escena anterior" title="Anterior">←</button>
+          <button id="play" aria-label="Iniciar recorrido automático" title="Reproducción automática">▶</button>
+          <button id="next" class="gold" aria-label="Escena siguiente">Siguiente <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </div>
+  </footer>
+</main>
+<noscript><p>Activa JavaScript para explorar la postal.</p><img src="Familia26.webp" alt="Postal familiar" style="width:100%"></noscript>
+</body>
+</html>
